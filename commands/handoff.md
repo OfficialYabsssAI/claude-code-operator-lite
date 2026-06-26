@@ -1,0 +1,1 @@
+I'm handing this codebase to someone new. Write a handoff doc: what it does, how to run it, the 3 biggest footguns, what's in progress, and what you'd fix if you had one more week. Keep it under 400 words.

@@ -1,0 +1,1 @@
+Run the full pre-ship check: run tests, run lint, build. If all green, summarize what changed and draft a conventional-commit message. Do NOT commit until I confirm. If anything's red, stop and show me the failure.
