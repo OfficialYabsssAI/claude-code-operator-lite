@@ -74,7 +74,7 @@ The Lite pack is 3 templates + 4 commands. The **full Claude Code Operator Syste
 
 It makes the $20–200/mo you already pay for Claude meaningfully more productive — copy the files, ship the same day.
 
-🔜 **The full system is dropping soon.** ⭐ Star + watch this repo to get notified the moment it lists.
+✅ **The full system is live → [Get the Claude Code Operator System — $49](https://officialyabsssai.gumroad.com/l/claude-operator-system)** (one-time, drop-in, ship the same day). ⭐ Star this repo too — it helps other Claude Code users find it.
 
 *(And if the Lite pack saved you a few minutes, a star helps other Claude Code users find it.)*
 
